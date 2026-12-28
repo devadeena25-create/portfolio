@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sanjaydeva M, a student and Python programmer.">
+  <title>Sanjaydeva M | Python Programmer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a class="logo" href="index.html">Sanjaydeva M</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="big" aria-hidden="true">DEVELOPER</div>
+      <div>
+        <p class="hello">Hello, I’m</p>
+        <h1>Sanjaydeva M</h1>
+        <p class="role">Python programmer and freelance web developer</p>
+        <p>I build practical software, including tools for computer health monitoring and ideas for heat-risk early warning.</p>
+        <div class="actions">
+          <a class="btn" href="#projects">View projects</a>
+          <a class="btn outline" href="contact.html">Contact me</a>
+        </div>
+      </div>
+      <div class="visual">
+        <img src="./deva.jpeg" alt="Sanjaydeva M">
+      </div>
+    </header>
+
+    <ul class="stats">
+      <li><b>3</b>Featured projects</li>
+      <li><b>3</b>Freelance services</li>
+      <li><b>Open</b>to small projects</li>
+    </ul>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I am a 20-year-old student interested in computer science and software development. I enjoy learning new technologies and turning ideas into useful applications. I am now starting out as a freelancer and building my web development skills. My goal is to become a successful software developer.</p>
+      <p>I like solving practical problems: keeping an eye on a computer’s health, thinking about how to warn people of dangerous heat, and building pages that present work clearly.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl>
+        <div><dt>Python</dt><dd>Programming and problem solving</dd></div>
+        <div><dt>Batch scripting</dt><dd>Windows command scripting</dd></div>
+        <div><dt>HTML and CSS</dt><dd>Website development (currently learning)</dd></div>
+        <div><dt>Microsoft Word</dt><dd>Documents, letters and resumes</dd></div>
+        <div><dt>Microsoft Excel</dt><dd>Spreadsheets, tables and basic formulas</dd></div>
+        <div><dt>PowerPoint</dt><dd>Clear presentation slides</dd></div>
+        <div><dt>Computer basics</dt><dd>Everyday computer use and file management</dd></div>
+      </dl>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="featured">
+        <div class="shot" aria-hidden="true">01</div><h3>PCPulse</h3>
+        <p>A project for monitoring a computer’s health in real time, so that the user can see how the machine is doing.</p><p class="tags">Monitoring · Computer health</p>
+      </article>
+      <div class="grid">
+        <article>
+          <div class="shot" aria-hidden="true">02</div><h3>AI-Based Heat Alert</h3>
+          <p>A concept that looks at heat-health risk area by area and gives early warning, so people can prepare.</p><p class="tags">Concept · AI · Public health</p>
+        </article>
+        <article>
+          <div class="shot" aria-hidden="true">03</div><h3>Portfolio website</h3>
+          <p>This site: a responsive layout with animations, built with HTML, CSS and a little JavaScript.</p><p class="tags">HTML · CSS · JavaScript</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="process">
+      <h2>How I work</h2>
+      <ol>
+        <li><b>Understand</b> Learn what you need.</li>
+        <li><b>Plan</b> Agree the features, price and date.</li>
+        <li><b>Build</b> Make it and share progress.</li>
+        <li><b>Deliver</b> Test, fix and hand over.</li>
+      </ol>
+    </section>
+
+    <section id="services">
+      <h2>Freelance services</h2>
+      <p>I am starting my freelance journey and welcome small projects.</p>
+      <div class="grid">
+        <article><h3>Simple websites</h3><p>Portfolio and small information pages with HTML and CSS.</p></article>
+        <article><h3>Python and Batch scripts</h3><p>Small tools that automate repeated tasks.</p></article>
+        <article><h3>Office work</h3><p>Word documents, Excel sheets and PowerPoint slides.</p></article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Let’s work together</h2>
+      <p>I am available for small freelance projects.</p>
+      <div class="actions"><a class="btn" href="contact.html">Contact me</a></div>
+    </section>
+  </main>
+
+  <footer>© 2026 Sanjaydeva M</footer>
+<script>
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){
+  document.querySelectorAll('article,.hero img').forEach(el=>{
+    el.addEventListener('pointermove',e=>{
+      const r=el.getBoundingClientRect();
+      const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      el.style.transform=`perspective(700px) rotateY(${x*14}deg) rotateX(${-y*14}deg) translateY(-4px)`;
+    });
+    el.addEventListener('pointerleave',()=>el.style.transform='');
+  });
+}
+</script>
+<script>
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll('section,.stats').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+}
+</script>
+</body>
+</html>

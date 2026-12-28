@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sanjaydeva M, a student and Python programmer.">
+  <title>Contact | Sanjaydeva M</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a class="logo" href="index.html">Sanjaydeva M</a>
+    <div class="links">
+      <a href="index.html#about">About</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#services">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="work">
+      <div>
+        <h2>Let’s work together</h2>
+        <p>I’m open to small websites, scripts and office work. Tell me what you need and when.</p>
+        <p class="tags">● Available for freelance</p>
+      </div>
+      <ul class="contacts">
+        <li><a id="email"><i>@</i><span><b>Email</b><small></small></span></a></li>
+        <li><a id="github"><i>&lt;/&gt;</i><span><b>GitHub</b><small></small></span></a></li>
+        <li><a id="linkedin"><i>in</i><span><b>LinkedIn</b><small></small></span></a></li>
+      </ul>
+      <div class="laptop" aria-hidden="true"><div class="screen">LET’S<br>BUILD<br>TOGETHER</div><div class="base"></div></div>
+    </section>
+    <section>
+      <h2>What to send</h2>
+      <ol>
+        <li><b>Your need</b> What you want made.</li>
+        <li><b>Examples</b> Designs or sites you like.</li>
+        <li><b>Timing</b> When you need it.</li>
+        <li><b>Budget</b> Your expected range.</li>
+      </ol>
+      <div class="actions"><a class="btn outline" href="index.html">Back to home</a></div>
+    </section>
+  </main>
+  <footer>© 2026 Sanjaydeva M</footer>
+  <script>
+  // EDIT THESE THREE LINES
+  const EMAIL='your-email@example.com';
+  const GITHUB='your-github-username';
+  const LINKEDIN='your-linkedin-id';
+
+  const set=(id,url,text)=>{const a=document.getElementById(id);a.href=url;a.querySelector('small').textContent=text};
+  set('email','mailto:'+EMAIL,EMAIL);
+  set('github','https://github.com/'+GITHUB,'github.com/'+GITHUB);
+  set('linkedin','https://www.linkedin.com/in/'+LINKEDIN,'linkedin.com/in/'+LINKEDIN);
+  </script>
+</body>
+</html>
